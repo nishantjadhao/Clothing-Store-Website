@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloth Store</title>
+    <link rel="stylesheet" href="Home.css">
+    <script src="https://kit.fontawesome.com/3666b88218.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="box1">
+                <h3>CL</h3>
+                <img src="./images/N_Logo.png" id="img1">
+                <h3>TH</h3>
+            </div>
+            <a href="./Home.html">Home</a>
+            <a href="./cart.html">Cart</a>
+            <a href="./contact.html">Contact</a>
+            <a href="./cart.html"><i class="fa-solid fa-cart-shopping fa-xl" style="color: #6428bd;"></i></a>
+        </nav>
+    </header>
+    <section class="section1">
+        <img src="./images/BB.jpg" id="img2">
+        <video src="./images/Video.mp4" controls autoplay muted id="img2"></video>
+    </section>
+
+
+    <section class="section2">
+        <div class="Book" class="book" data-id="1" data-name="T-Shirt" data-price="499">
+            <img src="./images/download1.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹399</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download1.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="2" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 2.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹459</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499 , './images/download 2.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="3" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 3.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹199</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download 3.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="4" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 4.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹499</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download 4.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="5" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 5.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹230</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download 5.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="6" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 6.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹150</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download 6.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="7" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 7.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹550</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download 7.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="8" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 8.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹450</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499, './images/download 8.jpg')">Add to Cart</button>
+        </div>
+    </section>
+
+    <section class="section3">
+        <img src="./images/download img 1.jpg" alt="" id="img3">
+    </section>
+
+    <section class="section4">
+        <div class="Book" class="book" data-id="1" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 11.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹500</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 11.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="2" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 12.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹250</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 12.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="3" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 13.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹200</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 13.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="4" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 14.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹400</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 14.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="5" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 15.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹199</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 15.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="6" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 16.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹429</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 16.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="7" data-name="T-Shirt" data-price="499">
+            <img src="./images/download 17.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹299</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 17.jpg')">Add to Cart</button>
+        </div>
+
+        <div class="Book" class="book" data-id="8" data-name="T-Shirt" data-price="499">
+            <img src="./images/download  18.jpg" alt="" class="Product">
+            <p>T-Shirt / ₹399</p>
+            <button class="btn" onclick="addToCart(1, 'T-Shirt', 499,'./images/download 18.jpg')">Add to Cart</button>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-left">
+            <h1>CL</h1>
+            <img src="./images/N_Logo.png" alt="Logo">
+            <h1>TH</h1>
+        </div>
+            <p class="para">© 2026 Your Company</p>
+    </footer>
+    <script src="Script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+    <script src="https://kit.fontawesome.com/3666b88218.js" crossorigin="anonymous"></script>
+</head>
+
+
+<style>
+  
+</style>
+
+<body>
+    <header>
+        <nav>
+            <div class="box1">
+                <h3>CL</h3>
+                <img src="./images/N_Logo.png" id="img1">
+                <h3>TH</h3>
+            </div>
+            <a href="./Home.html">Home</a>
+            <a href="./cart.html">Cart</a>
+            <a href="./contact.html">Contact</a>
+            <a href="./cart.html"><i class="fa-solid fa-cart-shopping fa-xl" style="color: #6428bd;"></i></a>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+        <h2>Contact Us</h2>
+
+        <form onsubmit="return validateForm()">
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label>Message</label>
+            <textarea id="message" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <footer class="footer">
+        <div class="footer-left">
+            <h1>CL</h1>
+            <img src="./images/N_Logo.png" alt="Logo">
+            <h1>TH</h1>
+        </div>
+        <p class="para">© 2026 Your Company</p>
+    </footer>
+    <script src="contact.js"></script>
+</body>
+
+</html>

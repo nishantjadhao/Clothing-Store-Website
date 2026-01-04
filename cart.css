@@ -1,0 +1,164 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: rgba(187, 219, 223, 0.731);
+}
+
+nav {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(133, 239, 239);
+    display: flex;
+}
+
+.box1 {
+    width: 100px;
+    height: 60px;
+    /* background-color: red; */
+    margin-left: 1%;
+    margin-right: 64%;
+    display: flex;
+}
+
+#img1 {
+    width: 100%;
+    height: 60px;
+    float: left;
+}
+
+a {
+    margin-left: 1%;
+    padding: 1%;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.section1 {
+    height: 500px;
+}
+
+.footer {
+    width: 100%;
+    height: 150px;
+    background-color: rgb(133, 239, 239);
+    justify-content: space-between;
+
+}
+
+.footer-left {
+    width: 14%;
+    height: 90px;
+    display: flex;
+    margin-left: 43%;
+}
+
+.footer img {
+    margin-top: 1%;
+}
+
+.para {
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE DESIGN */
+/* Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+    nav {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .box1 {
+        margin-right: auto;
+    }
+
+    a {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    .section1 {
+        height: auto;
+        padding: 20px;
+    }
+
+    .footer-left {
+        width: 30%;
+        margin-left: 35%;
+    }
+}
+
+/* Mobile devices (max-width: 768px) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .box1 {
+        margin: 0;
+        justify-content: center;
+    }
+
+    a {
+        display: block;
+        margin: 5px 0;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    #img1 {
+        width: 80px;
+        height: auto;
+    }
+
+    .section1 {
+        height: auto;
+    }
+
+    .footer {
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .footer-left {
+        width: 60%;
+        margin-left: 20%;
+        justify-content: center;
+    }
+
+    .para {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+
+/* Small mobile devices (max-width: 480px) */
+@media (max-width: 480px) {
+    a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .footer-left {
+        width: 80%;
+        margin-left: 10%;
+    }
+}
